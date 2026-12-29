@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: Please cite the manuscript and the version of the accompanying formulas you used.
+title: "Integer formulas for truncated polynomial products of lengths 9 and 10"
+type: software
+authors:
+  - family-names: Kim
+    given-names: Kangsu
+    affiliation: "KΛRMA Research"
+    orcid: "https://orcid.org/0009-0003-3133-8151"
+    email: "KARMA082@proton.me"
+version: 1.0.0
+date-released: '2026-12-30'
+license: MIT
+abstract: |-
+  We give two symmetric division-free integer formulas for truncated polynomial multiplication. At lengths 9 and 10 they use 25 and 30 products, respectively. Compared with the cited integer bounds, each saves one product. Both counts match the best published characteristic-2 bounds. The formulas work on any abelian group with a biadditive product, without divisions in the ring. The tables come with an exact integer verifier and axiom-free proofs in Lean 4.37.1.
+
+  AI-Assistance Disclosure
+
+  Large language models (Claude Opus, Gemini, and GPT/Codex) were used in proof search, exact-integer verification, Lean 4 formalization, and drafting. KΛRMA Research directed the research, set the verification standards, reviewed all results, and takes full responsibility for the content.

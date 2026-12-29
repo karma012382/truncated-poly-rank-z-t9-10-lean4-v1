@@ -1,0 +1,74 @@
+{
+  "title": "Integer formulas for truncated polynomial products of lengths 9 and 10",
+  "upload_type": "software",
+  "description": "<p>Kangsu Kim, KΛRMA Research. Contact KARMA082@proton.me.</p><p>We give two symmetric division-free integer formulas for truncated polynomial multiplication. At lengths 9 and 10 they use 25 and 30 products, respectively. Compared with the cited integer bounds, each saves one product. Both counts match the best published characteristic-2 bounds. The formulas work on any abelian group with a biadditive product, without divisions in the ring. The tables come with an exact integer verifier and axiom-free proofs in Lean 4.37.1.</p><p>Large language models (Claude Opus, Gemini, and GPT/Codex) were used in proof search, exact-integer verification, Lean 4 formalization, and drafting. KΛRMA Research directed the research, set the verification standards, reviewed all results, and takes full responsibility for the content.</p>",
+  "creators": [
+    {
+      "name": "Kim, Kangsu",
+      "affiliation": "KΛRMA Research",
+      "orcid": "0009-0003-3133-8151"
+    }
+  ],
+  "version": "1.0.0",
+  "publication_date": "2026-12-30",
+  "license": "MIT",
+  "related_identifiers": [
+    {
+      "scheme": "arxiv",
+      "identifier": "arXiv:2603.07280",
+      "relation": "cites"
+    },
+    {
+      "scheme": "doi",
+      "identifier": "10.1016/j.tcs.2011.02.031",
+      "relation": "cites"
+    },
+    {
+      "scheme": "arxiv",
+      "identifier": "arXiv:2612.34217",
+      "relation": "cites"
+    },
+    {
+      "scheme": "doi",
+      "identifier": "10.5281/zenodo.24774918",
+      "relation": "cites"
+    },
+    {
+      "scheme": "url",
+      "identifier": "https://github.com/wcgbg/tensor-rank-lower-bound/issues/2",
+      "relation": "cites"
+    },
+    {
+      "scheme": "url",
+      "identifier": "https://github.com/karma012382/truncated-poly-rank-f2-lower-lean4",
+      "relation": "cites"
+    },
+    {
+      "scheme": "doi",
+      "identifier": "10.5281/zenodo.25573159",
+      "relation": "cites"
+    },
+    {
+      "scheme": "doi",
+      "identifier": "10.1007/BF01683270",
+      "relation": "cites"
+    },
+    {
+      "scheme": "doi",
+      "identifier": "10.1145/322003.322014",
+      "relation": "cites"
+    },
+    {
+      "scheme": "doi",
+      "identifier": "10.5281/zenodo.24770430",
+      "relation": "cites"
+    }
+  ],
+  "keywords": [
+    "bilinear complexity",
+    "truncated polynomial multiplication",
+    "integer coefficients",
+    "nonassociative algebras",
+    "Lean 4"
+  ]
+}
