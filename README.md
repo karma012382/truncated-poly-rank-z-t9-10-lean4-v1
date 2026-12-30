@@ -47,3 +47,7 @@ The second run alters one output weight in a temporary copy of each source while
 Copy [MANUSCRIPT.tex](MANUSCRIPT.tex) to a clean directory. Set `SOURCE_DATE_EPOCH=1798588800`, `FORCE_SOURCE_DATE=1` and `TZ=UTC`. Run `pdflatex -interaction=nonstopmode -halt-on-error MANUSCRIPT.tex` three times. Compare the second and third PDFs. Reproducing a byte digest also depends on the TeX distribution and fonts.
 
 The [MIT license](LICENSE) applies to this release. The [citation file](CITATION.cff) includes the AI assistance disclosure.
+
+## Contact
+
+If you build on these results, please cite this release and let us know: https://thebenchmarque.com/karma-research#krForm
