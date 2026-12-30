@@ -1,6 +1,6 @@
 # Integer formulas for truncated polynomial products of lengths 9 and 10
 
-Kangsu Kim · KΛRMA Research · 2026-12-30 · v1.0.0 · MIT  
+Kangsu Kim · KΛRMA Research · 2026-12-30 · v1.0.1 · MIT  
 [ORCID 0009-0003-3133-8151](https://orcid.org/0009-0003-3133-8151) · [KARMA082@proton.me](mailto:KARMA082@proton.me)
 
 **Abstract.** We give two symmetric division-free integer formulas for truncated polynomial multiplication. At lengths 9 and 10 they use 25 and 30 products, respectively. Compared with the cited integer bounds, each saves one product. Both counts match the best published characteristic-2 bounds. The formulas work on any abelian group with a biadditive product, without divisions in the ring. The tables come with an exact integer verifier and axiom-free proofs in Lean 4.37.1.
@@ -24,7 +24,7 @@ For an associative ring this is multiplication modulo $x^n$ with a central varia
 
 **Theorem.** For each length in Table 1 the corresponding file in `formulas/` computes every $c_k$ with the indicated number of products in $A$. Each row uses the same integer weights on the left and right inputs. The weights apply in every characteristic.
 
-Our counts measure division-free integer bilinear formulas: one multiplication of two input linear forms per row, with additions and multiplication by fixed integers counted separately and no divisions in the ring. By contrast, over $\mathbb{Q}$ (or any field with at least $2n-2$ elements) the $2n-1$ upper bounds (17 at length 9 and 19 at length 10) of Winograd [Wi] and Fiduccia and Zalcstein [FZ], formalized in Lean 4 by Stapleton [St], require division. Table 1 records upper bounds.
+Our counts measure division-free integer bilinear formulas: one multiplication of two input linear forms per row, with additions and multiplication by fixed integers counted separately and no divisions in the ring. By contrast, over $\mathbb{Q}$ (or any field with at least $2n-2$ elements) the $2n-1$ upper bounds (17 at length 9 and 19 at length 10) of Winograd [Wi] and Fiduccia and Zalcstein [FZ], formalized in Lean 4 by Stapleton [St], require division.
 
 **Example.** At length 9, direct expansion uses $1+2+\cdots+9=45$ products. The table uses 25. Each of these products can contribute to several outputs. Section 2 shows how the unwanted terms cancel over the integers.
 
@@ -81,7 +81,7 @@ The JSON files are complete formulas. Each Lean file also contains its own liter
 
 The maxima are the largest absolute entries. A cell is an integer equality for one ordered triple $(i,j,k)$. A root is a named theorem selected for export in a `.roots` file.
 
-### Independent integer check
+### Exact integer check
 
 With Python 3.10 or later, the standard library suffices. The verifier checks the shape, symmetry and exact agreement of all 1,575 signed entries with the Lean lists. It fixes $i,j$, accumulates the whole output vector and compares all 1,729 cells, including every required zero.
 
@@ -92,7 +92,7 @@ python -I -B -X utf8 verify.py --force-fail
 
 The first run reports `FloatOps=0` and `BAD=0`. The second adds 1 to the first output weight at length 9 in memory. Only $C_{000}$ changes. It reports `BAD=1` and exits with status 1. Twenty matrix examples and 60 noncommutative, nonassociative three-dimensional integer algebra examples (30 per length) also check factor order. The exhaustive cell test proves the integer identities.
 
-### Lean 4.37.1 and independent replay
+### Lean 4.37.1 and kernel replay
 
 Each module imports only `Init`. Its `ZAlg` structure records the additive laws, the integer action and biadditivity. The theorem `tensor_identity_uvw` establishes the coordinate identity by direct kernel evaluation of the full grid.
 
@@ -109,7 +109,7 @@ The first command builds each source twice in clean directories, compares both o
 
 ### Integer benchmarks
 
-Wang [W, Table 6] cites Cenk and Özbudak [C] (as reference [13] in v11) for the ring-general bounds 27 and 31 at lengths 9 and 10. The footnote to that table gives an explicit 26-product integer formula at length 9, first appearing in v9 (3 July 2026) and retained in v11 (29 August 2026). Our integer comparisons therefore use 26 and 31. Our counts are for division-free integer bilinear formulas, distinct from the $2n-1$ division-allowed bounds (17 and 19) over fields with at least $2n-2$ elements [Wi], [FZ], [St]. The 25-product table answers the [length-9 question](https://github.com/wcgbg/tensor-rank-lower-bound/issues/2#issuecomment-7971297014) in [I] by exhibiting the integer formula.
+Wang [W, Table 6] cites Cenk and Özbudak [C] (as reference [13] in v11) for the ring-general bounds 27 and 31 at lengths 9 and 10. The footnote to that table gives an explicit 26-product integer formula at length 9, first appearing in v9 (3 July 2026) and retained in v11 (29 August 2026). Our integer comparisons therefore use 26 and 31. The 25-product table answers the [length-9 question](https://github.com/wcgbg/tensor-rank-lower-bound/issues/2#issuecomment-7971297014) in [I] by exhibiting the integer formula.
 
 ### Characteristic-2 benchmarks, lower bounds and attribution
 
@@ -123,7 +123,7 @@ Our earlier Lean 4 release [L] proves the $\mathbb{F}_2$ lower bounds 22 and 25 
 
 A zero residual modulo 2 can hide an even error. For example, change the first output weight of row 1 at length 9 from $1$ to $-1$. The binary table is unchanged, but the coefficient of $a_0 b_0$ in the constant output becomes $-1$. The test in Section 2 detects the difference of two.
 
-Table 1 records the best published characteristic-2 and integer bounds from the cited sources. The certificates establish upper bounds; determining the exact minimum number of products remains open.
+Table 1 records the best published characteristic-2 and integer bounds from the cited sources.
 
 ### References
 

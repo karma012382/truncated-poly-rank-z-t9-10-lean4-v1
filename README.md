@@ -1,9 +1,9 @@
 # Integer formulas for truncated polynomial products of lengths 9 and 10
 
-Kangsu Kim · KΛRMA Research · 2026-12-30 · v1.0.0 · MIT  
+Kangsu Kim · KΛRMA Research · 2026-12-30 · v1.0.1 · MIT  
 [ORCID 0009-0003-3133-8151](https://orcid.org/0009-0003-3133-8151) · [KARMA082@proton.me](mailto:KARMA082@proton.me)
 
-[Read the paper](MANUSCRIPT.pdf) · [Markdown edition](MANUSCRIPT.md) · [Release notes](RELEASE_NOTES_EXTERNAL.md) · [Citation](CITATION.cff)
+[Read the paper](MANUSCRIPT.pdf) · [Markdown edition](MANUSCRIPT.md) · [Release notes](RELEASE_NOTES.md) · [Citation](CITATION.cff)
 
 The two division-free formulas compute the first $n$ coefficients of an ordered polynomial product. They work for every abelian group with biadditive multiplication. The multiplication can be noncommutative and nonassociative, and it needs no unit.
 
